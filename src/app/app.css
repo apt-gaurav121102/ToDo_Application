@@ -1,0 +1,130 @@
+
+
+/* Full screen center */
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Title */
+h1 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Card container */
+.screen > div:first-of-type {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  background: #667eea;
+  color: #fff;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Hover effect */
+tr:hover {
+  background: #f5f7ff;
+}
+
+/* Delete button */
+button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Delete button style */
+td button {
+  background: #ff4d4d;
+  color: white;
+}
+
+td button:hover {
+  background: #e60000;
+}
+
+/* Input section */
+.screen > div:last-of-type {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Input */
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+/* Add button */
+.screen > div:last-of-type button {
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+}
+
+.screen > div:last-of-type button:hover {
+  background: #218838;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  th, td {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .screen > div:last-of-type {
+    flex-direction: column;
+  }
+
+  .screen > div:last-of-type button {
+    width: 100%;
+  }
+}
+
+/* 📱 Tablet */
+@media (max-width: 900px) {
+  .screen > div:first-of-type {
+    padding: 10px;
+  }
+}
